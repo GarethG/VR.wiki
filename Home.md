@@ -5,6 +5,8 @@ Installing
 You need the EXACT nvidia version spelled out in the readme for vr for linux. To get this you need to use a ppa. But you need to asign the ppa a higher priority in apt so that it uses the ppa rather than normal sources.
 
 do this by adding to the following file in /etc/apt/sources.list.d
+CHECK FORMATING
+
 Package:  libcuda1-375
 Pin: release o=LP-PPA-mamarley-nvidia-dev
 Pin-Priority: 1000
