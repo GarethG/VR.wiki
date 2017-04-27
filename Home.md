@@ -30,3 +30,5 @@ Pin-Priority: 1000
 
 Outlined in https://github.com/ValveSoftware/SteamVR-for-Linux/issues/3
 
+OPt into steam beta
+Steamvr must be beta
