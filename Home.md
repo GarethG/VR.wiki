@@ -32,3 +32,10 @@ Outlined in https://github.com/ValveSoftware/SteamVR-for-Linux/issues/3
 
 OPt into steam beta
 Steamvr must be beta
+
+run steam as STEAM_RUNTIME_PREFER_HOST_LIBRARIES=0 steam
+
+might have to turn off hdmi out via xrandr
+
+Useful links
+https://github.com/robosavvy/vive_ros/issues/10
